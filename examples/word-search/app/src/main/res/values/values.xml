@@ -1,0 +1,8 @@
+<resources>
+  <string name="app_name">Word Voyage</string>
+  <color name="brand_1">#241A5E</color>
+  <color name="brand_2">#3B2A8C</color>
+  <color name="brand_3">#FF7A59</color>
+  <color name="brand_4">#FFF4E8</color>
+  <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar"><item name="android:windowBackground">@color/brand_1</item><item name="android:windowFullscreen">true</item></style>
+</resources>

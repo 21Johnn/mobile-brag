@@ -1,0 +1,3 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.mbragdemo.match3'; compileSdk 34
+  defaultConfig { applicationId 'com.mbragdemo.match3'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' } }

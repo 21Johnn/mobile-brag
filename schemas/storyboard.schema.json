@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "concept": {
+      "type": "string"
+    },
+    "style": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "bpm": {
+      "type": "number",
+      "minimum": 40,
+      "maximum": 220
+    },
+    "seed": {
+      "type": "number"
+    },
+    "copySource": {
+      "type": "string",
+      "enum": [
+        "template",
+        "authored"
+      ]
+    },
+    "brand": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "colors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "icon": {
+          "type": "string"
+        },
+        "font": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "colors"
+      ]
+    },
+    "scenes": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "hook",
+              "demo",
+              "pair",
+              "outro"
+            ]
+          },
+          "duration": {
+            "type": "number",
+            "minimum": 0.4
+          },
+          "title": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "subtitle": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "narration": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "layout": {
+            "type": "string",
+            "enum": [
+              "device",
+              "tilt-left",
+              "tilt-right",
+              "full",
+              "closeup"
+            ]
+          },
+          "focus": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "x",
+              "y"
+            ]
+          },
+          "clips": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "segment": {
+                  "type": "integer",
+                  "minimum": -9007199254740991,
+                  "maximum": 9007199254740991
+                },
+                "from": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "to": {
+                  "type": "number"
+                },
+                "speed": {
+                  "type": "number",
+                  "minimum": 0.25,
+                  "maximum": 4
+                },
+                "score": {
+                  "type": "number"
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "touches": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "t": {
+                        "type": "number"
+                      },
+                      "tEnd": {
+                        "type": "number"
+                      },
+                      "points": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "x": {
+                              "type": "number"
+                            },
+                            "y": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "x",
+                            "y"
+                          ]
+                        }
+                      }
+                    },
+                    "required": [
+                      "t",
+                      "tEnd",
+                      "points"
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "segment",
+                "from",
+                "to",
+                "speed",
+                "score",
+                "reason",
+                "touches"
+              ]
+            }
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "duration",
+          "clips"
+        ]
+      }
+    }
+  },
+  "required": [
+    "concept",
+    "style",
+    "duration",
+    "bpm",
+    "seed",
+    "copySource",
+    "brand",
+    "scenes"
+  ]
+}

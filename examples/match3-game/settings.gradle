@@ -1,0 +1,2 @@
+rootProject.name = 'Gem Rush'
+include ':app'

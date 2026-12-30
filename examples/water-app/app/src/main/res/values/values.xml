@@ -1,0 +1,8 @@
+<resources>
+  <string name="app_name">Sipwell</string>
+  <color name="brand_1">#F3FAFD</color>
+  <color name="brand_2">#0B7FAB</color>
+  <color name="brand_3">#12B5CB</color>
+  <color name="brand_4">#0A2E3D</color>
+  <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar"><item name="android:windowBackground">@color/brand_1</item><item name="android:statusBarColor">@color/brand_1</item><item name="android:windowLightStatusBar">true</item><item name="android:colorAccent">@color/brand_2</item></style>
+</resources>

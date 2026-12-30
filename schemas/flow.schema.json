@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "steps": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "tap",
+              "doubleTap",
+              "longPress",
+              "drag",
+              "swipe",
+              "scroll",
+              "type",
+              "back",
+              "enter",
+              "wait"
+            ]
+          },
+          "target": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "desc": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "cls": {
+                "type": "string"
+              },
+              "index": {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              },
+              "image": {
+                "description": "PNG crop of the element, relative to the flow file",
+                "type": "string"
+              },
+              "at": {
+                "description": "Last resort: fraction of the screen",
+                "type": "object",
+                "properties": {
+                  "x": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "y": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                },
+                "required": [
+                  "x",
+                  "y"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          },
+          "to": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "desc": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "cls": {
+                "type": "string"
+              },
+              "index": {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              },
+              "image": {
+                "description": "PNG crop of the element, relative to the flow file",
+                "type": "string"
+              },
+              "at": {
+                "description": "Last resort: fraction of the screen",
+                "type": "object",
+                "properties": {
+                  "x": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "y": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                },
+                "required": [
+                  "x",
+                  "y"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "up",
+              "down",
+              "left",
+              "right"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "ms": {
+            "type": "number"
+          },
+          "expect": {
+            "type": "object",
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "gone": {
+                "type": "string"
+              },
+              "change": {
+                "type": "boolean"
+              }
+            },
+            "additionalProperties": false
+          },
+          "feature": {
+            "description": "What this step shows. Steps with a feature become scenes",
+            "type": "string"
+          },
+          "optional": {
+            "description": "Skip quietly if the target is missing, e.g. onboarding",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "steps"
+  ],
+  "additionalProperties": false
+}

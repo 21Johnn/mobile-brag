@@ -1,0 +1,49 @@
+{
+  "name": "mobile-brag",
+  "version": "0.1.0",
+  "description": "Claude Code skill that analyses, drives, plays, records and edits promo videos for mobile apps and games",
+  "license": "MIT",
+  "private": true,
+  "repository": { "type": "git", "url": "git+https://github.com/21Johnn/mobile-brag.git" },
+  "type": "module",
+  "bin": {
+    "mobile-brag": "./bin/mobile-brag.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "brag": "node bin/mobile-brag.mjs",
+    "doctor": "node bin/mobile-brag.mjs doctor",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/unit/*.test.ts",
+    "test:render": "node --import tsx --test tests/render/*.test.ts",
+    "test:device": "node --import tsx --test --test-concurrency=1 tests/device/*.test.ts"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^6.0.1",
+    "@fontsource/inter": "^6.0.2",
+    "@fontsource/orbitron": "^6.0.0",
+    "@fontsource/playfair-display": "^6.0.2",
+    "@fontsource/sora": "^6.0.2",
+    "@fontsource/space-grotesk": "^6.0.2",
+    "@remotion/bundler": "^4.0.552",
+    "@remotion/cli": "^4.0.552",
+    "@remotion/renderer": "^4.0.552",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "fast-xml-parser": "^5.12.2",
+    "pngjs": "^7.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.552",
+    "tesseract.js": "^7.0.0",
+    "tsx": "^4.23.18",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/pngjs": "^6.0.5",
+    "@types/react": "^19.3.4",
+    "typescript": "^5.9.3"
+  }
+}

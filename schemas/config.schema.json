@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "device": {
+      "description": "adb serial, AVD name or iOS simulator UDID",
+      "type": "string"
+    },
+    "fps": {
+      "default": 30,
+      "anyOf": [
+        {
+          "type": "number",
+          "const": 30
+        },
+        {
+          "type": "number",
+          "const": 60
+        }
+      ]
+    },
+    "language": {
+      "default": "en",
+      "type": "string",
+      "enum": [
+        "pt-BR",
+        "pt-PT",
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it"
+      ]
+    },
+    "style": {
+      "default": "auto",
+      "type": "string"
+    },
+    "duration": {
+      "default": 30,
+      "type": "number",
+      "minimum": 5,
+      "maximum": 180
+    },
+    "mode": {
+      "default": "auto",
+      "type": "string",
+      "enum": [
+        "auto",
+        "human",
+        "expert",
+        "showcase",
+        "tutorial",
+        "cinematic"
+      ]
+    },
+    "outputDir": {
+      "default": "mobile-brag-output",
+      "type": "string"
+    },
+    "retries": {
+      "default": 2,
+      "description": "Attempts to redo a failed interaction or take",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "recordSeconds": {
+      "default": 75,
+      "description": "Upper bound for one recording session",
+      "type": "number",
+      "minimum": 5,
+      "maximum": 900
+    },
+    "allowInstrumentation": {
+      "default": false,
+      "description": "Use a development state bridge if the app has one",
+      "type": "boolean"
+    },
+    "clearAppData": {
+      "default": false,
+      "description": "Wipe the app data before recording. Emulators only",
+      "type": "boolean"
+    },
+    "music": {
+      "default": "auto",
+      "description": "\"auto\" (synthesised, original), \"none\", or a path to a file you have the rights to",
+      "type": "string"
+    },
+    "musicBpm": {
+      "description": "Tempo of your own music file, for cutting on the beat",
+      "type": "number"
+    },
+    "narration": {
+      "default": "off",
+      "description": "\"system\" uses the voices installed in the OS",
+      "type": "string",
+      "enum": [
+        "off",
+        "system"
+      ]
+    },
+    "voice": {
+      "type": "string"
+    },
+    "build": {
+      "default": {},
+      "type": "object",
+      "properties": {
+        "command": {
+          "type": "string"
+        },
+        "artifact": {
+          "type": "string"
+        }
+      }
+    },
+    "appId": {
+      "type": "string"
+    },
+    "launchExtras": {
+      "default": {},
+      "description": "Android intent extras, e.g. a deterministic seed your debug build reads",
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": [
+          "string",
+          "number",
+          "boolean"
+        ]
+      }
+    },
+    "avoid": {
+      "default": [],
+      "description": "Extra labels the UI agent must never tap",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "game": {
+      "default": {},
+      "type": "object",
+      "properties": {
+        "genre": {
+          "type": "string"
+        },
+        "rows": {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+        },
+        "cols": {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+        },
+        "words": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "spawner": {
+          "description": "Merge games: button that adds a piece, as a fraction of the screen",
+          "type": "object",
+          "properties": {
+            "x": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "y": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "x",
+            "y"
+          ]
+        },
+        "winText": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

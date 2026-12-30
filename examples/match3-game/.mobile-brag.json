@@ -1,0 +1,5 @@
+{
+  "appId": "com.mbragdemo.match3",
+  "build": { "command": "node ../../scripts/build-demo-apk.mjs .", "artifact": "build/app-debug.apk" },
+  "launchExtras": { "mbrag_seed": 5 }
+}

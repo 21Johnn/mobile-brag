@@ -1,0 +1,3 @@
+<resources>
+  <item type="id" name="nav_home"/><item type="id" name="nav_stats"/><item type="id" name="nav_settings"/><item type="id" name="onboarding_next"/><item type="id" name="progress_ring"/><item type="id" name="add_glass"/><item type="id" name="add_bottle"/><item type="id" name="week_chart"/><item type="id" name="reminders_switch"/><item type="id" name="name_field"/><item type="id" name="open_plus"/><item type="id" name="delete_data"/><item type="id" name="subscribe_button"/><item type="id" name="close_plus"/>
+</resources>

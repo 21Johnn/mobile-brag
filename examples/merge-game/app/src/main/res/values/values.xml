@@ -1,0 +1,8 @@
+<resources>
+  <string name="app_name">Merge Garden</string>
+  <color name="brand_1">#173F35</color>
+  <color name="brand_2">#2E7D4F</color>
+  <color name="brand_3">#FFD54F</color>
+  <color name="brand_4">#F6FFF2</color>
+  <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar"><item name="android:windowBackground">@color/brand_1</item><item name="android:windowFullscreen">true</item></style>
+</resources>

@@ -1,0 +1,2 @@
+rootProject.name = 'Merge Garden'
+include ':app'

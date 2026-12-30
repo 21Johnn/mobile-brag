@@ -1,0 +1,4 @@
+{
+  "appId": "com.mbragdemo.water",
+  "build": { "command": "node ../../scripts/build-demo-apk.mjs .", "artifact": "build/app-debug.apk" }
+}

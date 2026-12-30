@@ -1,0 +1,8 @@
+<resources>
+  <string name="app_name">Gem Rush</string>
+  <color name="brand_1">#10002B</color>
+  <color name="brand_2">#3A0CA3</color>
+  <color name="brand_3">#F72585</color>
+  <color name="brand_4">#4CC9F0</color>
+  <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar"><item name="android:windowBackground">@color/brand_1</item><item name="android:windowFullscreen">true</item></style>
+</resources>
