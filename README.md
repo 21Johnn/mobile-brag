@@ -52,7 +52,7 @@ On macOS or Linux:
 bash install.sh
 ```
 
-The installer copies the skill to `~/.claude/skills/mobile-brag`, installs about 330 MB of packages there, and prints a diagnosis that says what is missing. It needs no admin rights. If `/mobile-brag` is not in the menu afterwards, restart Claude Code.
+The installer copies the skill to `~/.claude/skills/mobile-brag`, installs about 330 MB of packages there, and prints a diagnosis that says what is missing. This takes a few minutes; let it finish. It needs no admin rights. If `/mobile-brag` is not in the menu afterwards, restart Claude Code.
 
 **Update:** `git pull`, then run the installer again. **Remove:** run it with `--uninstall`.
 

@@ -52,7 +52,7 @@ No macOS ou Linux:
 bash install.sh
 ```
 
-O instalador copia a skill para `~/.claude/skills/mobile-brag`, instala ali cerca de 330 MB de pacotes e mostra um diagnóstico com o que estiver faltando. Não precisa de administrador. Se `/mobile-brag` não aparecer no menu, reinicie o Claude Code.
+O instalador copia a skill para `~/.claude/skills/mobile-brag`, instala ali cerca de 330 MB de pacotes e mostra um diagnóstico com o que estiver faltando. Leva alguns minutos; deixe terminar. Não precisa de administrador. Se `/mobile-brag` não aparecer no menu, reinicie o Claude Code.
 
 **Atualizar:** `git pull` e rode o instalador de novo. **Remover:** rode o instalador com `--uninstall`.
 
